@@ -11,6 +11,12 @@
     <category term="CTF" />
     <category term="Writeup" />
     <category term="moectf2026" />
+    <category term="misc" />
+    <category term="forensics" />
+    <category term="file-analysis" />
+    <category term="steganography" />
+    <category term="zip-anomaly" />
+    <category term="png-metadata-stego" />
     <entry>
         <id>https://nanamitouko0219.github.io/2026/08/17/My-New-Post/</id>
         <title>My New Post</title>
